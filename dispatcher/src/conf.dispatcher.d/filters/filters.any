@@ -12,6 +12,9 @@ $include "./default_filters.any"
 # Allow manifest.webmanifest files located in the content
 /0102 { /type "allow" /extension "webmanifest" /path "/content/*/manifest" }
 
+# Allow Content AI Search (search + generative summary) on publish
+/0103 { /type "allow" /method "GET" /extension "json" /selectors '(search|gensearch)' /path "/content/*" }
+
 # Allow Quick Search
 /0110 { /type "allow" /extension "json" /selectors "searchresults" /path "/content/*" }
 

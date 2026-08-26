@@ -1,0 +1,154 @@
+/*
+ *  Copyright 2026 Adobe
+ *
+ *  Licensed under the Apache License, Version 2.0 (the "License");
+ *  you may not use this file except in compliance with the License.
+ *  You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ *  Unless required by applicable law or agreed to in writing, software
+ *  distributed under the License is distributed on an "AS IS" BASIS,
+ *  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ *  See the License for the specific language governing permissions and
+ *  limitations under the License.
+ */
+
+.cmp-contentaisearch {
+    margin: 0 0 ($gutter-padding * 2);
+}
+
+.cmp-contentaisearch__form {
+    display: flex;
+    flex-direction: column;
+    gap: $gutter-padding;
+}
+
+.cmp-contentaisearch__field {
+    display: flex;
+    align-items: center;
+    padding: 0.35rem 0.5rem 0.35rem 1rem;
+    border: 1px solid $gray-light;
+    background: $white;
+}
+
+.cmp-contentaisearch__input {
+    flex: 1;
+    min-height: 2.75rem;
+    border: 0;
+    background: transparent;
+    color: $text-color;
+    outline: none;
+    font-size: $font-size-medium;
+
+    &::placeholder {
+        color: $gray;
+    }
+}
+
+.cmp-contentaisearch__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: $gray;
+    font-size: $font-size-small;
+}
+
+.cmp-contentaisearch__summary {
+    margin: $gutter-padding 0;
+}
+
+.cmp-contentaisearch__summary-card {
+    padding: $gutter-padding * 1.5;
+    border: 1px solid $gray-light;
+    background: $gray-lighter;
+}
+
+.cmp-contentaisearch__summary-title {
+    margin: 0;
+    font-family: $font-family-serif;
+    color: $text-color;
+}
+
+.cmp-contentaisearch__summary-attribution {
+    margin: 0.15rem 0 0;
+    color: $gray;
+}
+
+.cmp-contentaisearch__summary-text {
+    color: $text-color;
+
+    p {
+        margin: 0 0 0.75em;
+    }
+
+    a {
+        color: $link-color;
+    }
+}
+
+.cmp-contentaisearch__disclaimer {
+    margin-top: $gutter-padding;
+    color: $gray;
+    font-size: $font-size-small;
+}
+
+.cmp-contentaisearch__error {
+    color: $pink;
+}
+
+.cmp-contentaisearch__results-section {
+    margin-top: $gutter-padding * 1.5;
+}
+
+.cmp-contentaisearch__results-status {
+    color: $gray;
+    font-size: $font-size-small;
+}
+
+.cmp-contentaisearch__results {
+    display: grid;
+    gap: $gutter-padding;
+}
+
+.cmp-contentaisearch--card .cmp-contentaisearch__results {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.cmp-contentaisearch__card,
+.cmp-contentaisearch__row {
+    display: block;
+    padding: $gutter-padding;
+    border: 1px solid $gray-light;
+    background: $white;
+    color: inherit;
+    text-decoration: none;
+}
+
+.cmp-contentaisearch__card:hover,
+.cmp-contentaisearch__row:hover {
+    border-color: $black;
+}
+
+.cmp-contentaisearch__card-title,
+.cmp-contentaisearch__row-title {
+    margin: 0 0 0.4rem;
+    font-family: $font-family-serif;
+    color: $text-color;
+}
+
+.cmp-contentaisearch__card-description,
+.cmp-contentaisearch__row-description {
+    margin: 0;
+    color: $gray;
+}
+
+.cmp-contentaisearch__source-chip {
+    display: inline-flex;
+    margin: 0.2rem 0.35rem 0 0;
+    padding: 0.2rem 0.6rem;
+    background: $gray-light;
+    color: $black;
+    font-size: $font-size-small;
+    text-decoration: none;
+}
