@@ -5,3 +5,13 @@
 #
 
 $include "./default_rules.any"
+
+# Do not cache Content AI Search JSON (query-specific)
+/0002 {
+	/glob "*.search.json*"
+	/type "deny"
+}
+/0003 {
+	/glob "*.gensearch.json*"
+	/type "deny"
+}
