@@ -1,3 +1,5 @@
 {
-  "apiKey": "$[secret:CONTENT_AI_API_KEY]"
+  "apiKey": "$[secret:CONTENT_AI_API_KEY]",
+  "connectionTimeout": 5000,
+  "socketTimeout": 60000
 }
